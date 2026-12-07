@@ -3,398 +3,238 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ishan Bhat | Portfolio</title>
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-      rel="stylesheet"
+    <title>Ishan Bhat — Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Ishan Bhat is a developer working on data science, machine learning, and practical AI applications. Projects include Knowlex, NanoTorch, Tripmind, and Vocalis."
     />
+    <meta name="theme-color" content="#fbfbfa" />
+    <meta property="og:title" content="Ishan Bhat — Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Data science, machine learning, and practical AI projects by Ishan Bhat."
+    />
+    <meta property="og:type" content="website" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- Navigation -->
-    <nav class="nav">
-      <a href="#intro" class="nav-item" title="Home">
-        <i class="fas fa-home"></i>
-      </a>
-      <a href="#ml-projects" class="nav-item" title="ML Projects">
-        <i class="fas fa-brain"></i>
-      </a>
-      <a href="#python-projects" class="nav-item" title="Python Projects">
-        <i class="fab fa-python"></i>
-      </a>
-      <a href="#contact" class="nav-item" title="Contact">
-        <i class="fas fa-envelope"></i>
-      </a>
-    </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Intro Section -->
-    <section id="intro">
-      <div class="intro-content">
-        <h1>Ishan Bhat</h1>
-        <p class="description">
-          Passionate about Data Science, AI, and Machine Learning. I love
-          building innovative projects that solve real-world problems and
-          exploring cutting-edge technologies to create impactful solutions.
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="wordmark" href="#top">Ishan Bhat</a>
+        <nav aria-label="Primary">
+          <a href="#work">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap" id="top">
+        <p class="eyebrow">Software · Data · AI</p>
+        <h1>I build simple, useful software with data and AI.</h1>
+        <p class="lead">
+          I'm Ishan Bhat, a developer interested in data science, machine
+          learning, and building tools that solve real problems. Here are a few
+          projects I've built recently.
         </p>
-        <div class="cta-buttons">
-          <a href="#ml-projects" class="btn btn-primary">
-            <i class="fas fa-brain"></i>
-            ML Projects
-          </a>
-          <a href="#python-projects" class="btn btn-secondary">
-            <i class="fab fa-python"></i>
-            Python Projects
-          </a>
+        <div class="hero-links">
+          <a class="button" href="#work">View projects</a>
+          <a
+            class="text-link"
+            href="https://github.com/bhatishan2003"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub <span aria-hidden="true">↗</span></a
+          >
         </div>
+      </section>
+
+      <section class="section wrap" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <h2 id="work-title">Selected projects</h2>
+          <span class="count">04</span>
+        </div>
+
+        <ol class="projects">
+          <li class="project">
+            <div class="project-top">
+              <h3>Knowlex</h3>
+              <a
+                class="project-link"
+                href="https://github.com/bhatishan2003/knowlex"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <p>
+              An AI research assistant that ingests scientific PDFs and helps
+              researchers search, compare, and synthesize literature. Built with
+              hybrid RAG — Qdrant, BM25, reciprocal rank fusion, and
+              cross-encoder reranking — on a FastAPI and PostgreSQL backend.
+            </p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>RAG</li>
+              <li>Qdrant</li>
+              <li>PostgreSQL</li>
+            </ul>
+          </li>
+
+          <li class="project">
+            <div class="project-top">
+              <h3>NanoTorch</h3>
+              <a
+                class="project-link"
+                href="https://github.com/bhatishan2003/nanotorch"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <p>
+              A tiny, educational autograd engine written in pure Python.
+              NanoTorch implements tensors, backpropagation, layers, optimizers,
+              losses, and training utilities from scratch to show how frameworks
+              like PyTorch work under the hood.
+            </p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Python</li>
+              <li>Autograd</li>
+              <li>Neural Networks</li>
+              <li>Education</li>
+            </ul>
+          </li>
+
+          <li class="project">
+            <div class="project-top">
+              <h3>Tripmind</h3>
+              <a
+                class="project-link"
+                href="https://github.com/bhatishan2003/tripmind"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <p>
+              An AI-powered travel planner that turns a destination, dates,
+              budget, and interests into a personalized day-by-day itinerary. It
+              uses LLMs grounded in a local RAG knowledge base, with JWT auth,
+              PostgreSQL vector search, and a React frontend.
+            </p>
+            <ul class="tags" aria-label="Technologies">
+              <li>FastAPI</li>
+              <li>React</li>
+              <li>pgvector</li>
+              <li>LLM</li>
+              <li>RAG</li>
+            </ul>
+          </li>
+
+          <li class="project">
+            <div class="project-top">
+              <h3>Vocalis</h3>
+              <a
+                class="project-link"
+                href="https://github.com/bhatishan2003/vocalis"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <p>
+              A fast voice-dictation CLI for developers. Vocalis transcribes
+              speech with Groq Whisper, removes filler words, formats the result
+              as prose, code, or a prompt, and copies it straight to the
+              clipboard.
+            </p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Python</li>
+              <li>CLI</li>
+              <li>Groq</li>
+              <li>Whisper</li>
+              <li>Developer Tool</li>
+            </ul>
+          </li>
+        </ol>
+
+        <p class="more">
+          If you want to see my other works, go to my
+          <a
+            href="https://github.com/bhatishan2003"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub <span aria-hidden="true">↗</span></a
+          >.
+        </p>
+      </section>
+
+      <section class="section wrap" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <h2 id="about-title">About</h2>
+        </div>
+        <div class="prose">
+          <p>
+            I'm a developer focused on data science, machine learning, and
+            practical AI applications. I like working across the stack — from
+            Python backends and retrieval systems to simple frontends — and I
+            learn best by building things from first principles.
+          </p>
+          <p>
+            My recent work explores retrieval-augmented generation, LLM-powered
+            tools, and the internals of deep learning. I'm always interested in
+            projects that turn complicated ideas into something clear and
+            useful.
+          </p>
+        </div>
+      </section>
+
+      <section class="section wrap" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <h2 id="contact-title">Contact</h2>
+        </div>
+        <p class="contact-intro">
+          I'm happy to talk about projects, collaboration, or opportunities.
+        </p>
+        <ul class="contact-list">
+          <li>
+            <span>Email</span>
+            <a href="mailto:ishan2003bhat@gmail.com"
+              >ishan2003bhat@gmail.com</a
+            >
+          </li>
+          <li>
+            <span>GitHub</span>
+            <a
+              href="https://github.com/bhatishan2003"
+              target="_blank"
+              rel="noopener noreferrer"
+              >github.com/bhatishan2003</a
+            >
+          </li>
+          <li>
+            <span>LinkedIn</span>
+            <a
+              href="https://www.linkedin.com/in/ishanbhat01/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >linkedin.com/in/ishanbhat01</a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© 2026 Ishan Bhat</p>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
       </div>
-    </section>
-
-    <!-- Machine Learning Projects Section -->
-    <section id="ml-projects">
-      <div class="animate-on-scroll">
-        <h2 class="section-title">Machine Learning Projects</h2>
-        <div class="projects-container">
-          <div class="project-card animate-on-scroll">
-            <div class="project-header">
-              <div class="project-icon">
-                <i class="fas fa-brain"></i>
-              </div>
-              <a
-                href="https://github.com/bhatishan2003/fashion-mnist-pytorch"
-                class="project-title"
-                target="_blank"
-              >
-                Fashion-MNIST with PyTorch
-              </a>
-            </div>
-            <p class="project-description">
-              A comprehensive deep learning project that classifies fashion
-              images using PyTorch. Features neural network architecture design,
-              model training optimization, and detailed performance evaluation
-              with visualizations.
-            </p>
-            <div class="project-tech">
-              <span class="tech-tag">PyTorch</span>
-              <span class="tech-tag">Deep Learning</span>
-              <span class="tech-tag">CNN</span>
-              <span class="tech-tag">Computer Vision</span>
-            </div>
-            <div class="project-links">
-              <a
-                href="https://github.com/bhatishan2003/fashion-mnist-pytorch"
-                class="project-link"
-                target="_blank"
-              >
-                <i class="fab fa-github"></i>
-                View Code
-              </a>
-            </div>
-          </div>
-        </div>
-        <div class="see-more-container">
-          <a href="https://github.com/bhatishan2003?tab=repositories" class="see-more-btn" target="_blank">
-            <i class="fab fa-github"></i>
-            See Other Projects
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Python Projects Section -->
-    <section id="python-projects">
-      <div class="animate-on-scroll">
-        <h2 class="section-title">Python Projects</h2>
-        <div class="projects-container">
-          <div class="project-card animate-on-scroll">
-            <div class="project-header">
-              <div class="project-icon">
-                <i class="fas fa-cloud-sun"></i>
-              </div>
-              <a
-                href="https://github.com/bhatishan2003/weathora"
-                class="project-title"
-                target="_blank"
-              >
-                Weathora
-              </a>
-            </div>
-            <p class="project-description">
-              A simple Python CLI tool to fetch live weather data from any city using the OpenWeather API. Features current weather conditions, temperature, humidity, and weather descriptions with a clean command-line interface.
-            </p>
-            <div class="project-tech">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">API Integration</span>
-              <span class="tech-tag">CLI</span>
-              <span class="tech-tag">Weather Data</span>
-            </div>
-            <div class="project-links">
-              <a
-                href="https://github.com/bhatishan2003/weathora"
-                class="project-link"
-                target="_blank"
-              >
-                <i class="fab fa-github"></i>
-                View Code
-              </a>
-            </div>
-          </div>
-
-          <div class="project-card animate-on-scroll">
-            <div class="project-header">
-              <div class="project-icon">
-                <i class="fas fa-comments"></i>
-              </div>
-              <a
-                href="https://github.com/bhatishan2003/chatterflow"
-                class="project-title"
-                target="_blank"
-              >
-                Chatterflow
-              </a>
-            </div>
-            <p class="project-description">
-              A simple socket-based chat application with register/login functionality and private messaging capabilities. Built with Python sockets, featuring real-time communication and user authentication system.
-            </p>
-            <div class="project-tech">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Socket Programming</span>
-              <span class="tech-tag">Networking</span>
-              <span class="tech-tag">Real-time Chat</span>
-            </div>
-            <div class="project-links">
-              <a
-                href="https://github.com/bhatishan2003/chatterflow"
-                class="project-link"
-                target="_blank"
-              >
-                <i class="fab fa-github"></i>
-                View Code
-              </a>
-            </div>
-          </div>
-
-          <div class="project-card animate-on-scroll">
-            <div class="project-header">
-              <div class="project-icon">
-                <i class="fas fa-font"></i>
-              </div>
-              <a
-                href="https://github.com/bhatishan2003/asciigenator"
-                class="project-title"
-                target="_blank"
-              >
-                ASCIIgenator
-              </a>
-            </div>
-            <p class="project-description">
-              A creative Python tool that transforms ordinary text into stunning
-              ASCII art. Features multiple font styles, customizable output
-              formats, and an intuitive command-line interface for quick
-              text-to-art conversion.
-            </p>
-            <div class="project-tech">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">ASCII Art</span>
-              <span class="tech-tag">CLI</span>
-              <span class="tech-tag">Text Processing</span>
-            </div>
-            <div class="project-links">
-              <a
-                href="https://github.com/bhatishan2003/asciigenator"
-                class="project-link"
-                target="_blank"
-              >
-                <i class="fab fa-github"></i>
-                View Code
-              </a>
-            </div>
-          </div>
-
-          <div class="project-card animate-on-scroll">
-            <div class="project-header">
-              <div class="project-icon">
-                <i class="fas fa-gamepad"></i>
-              </div>
-              <a
-                href="https://github.com/bhatishan2003/snakerun"
-                class="project-title"
-                target="_blank"
-              >
-                SnakeRun
-              </a>
-            </div>
-            <p class="project-description">
-              A terminal-based Snake game built with Python. Features
-              score tracking, collision detection and responsive controls. A perfect blend of classic gaming and
-              modern programming practices.
-            </p>
-            <div class="project-tech">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Game Development</span>
-              <span class="tech-tag">Terminal UI</span>
-              <span class="tech-tag">Object-Oriented</span>
-            </div>
-            <div class="project-links">
-              <a
-                href="https://github.com/bhatishan2003/snakerun"
-                class="project-link"
-                target="_blank"
-              >
-                <i class="fab fa-github"></i>
-                View Code
-              </a>
-            </div>
-          </div>
-        </div>
-        <div class="see-more-container">
-          <a href="https://github.com/bhatishan2003?tab=repositories" class="see-more-btn" target="_blank">
-            <i class="fab fa-github"></i>
-            See Other Projects
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-      <div class="animate-on-scroll">
-        <h2 class="section-title">Get In Touch</h2>
-        <div class="contact-container">
-          <div class="contact-item">
-            <div class="contact-icon">
-              <i class="fas fa-envelope"></i>
-            </div>
-            <div class="contact-details">
-              <h4>Email</h4>
-              <p>
-                <a href="mailto:ishan2003bhat@gmail.com"
-                  >ishan2003bhat@gmail.com</a
-                >
-              </p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon">
-              <i class="fab fa-github"></i>
-            </div>
-            <div class="contact-details">
-              <h4>GitHub</h4>
-              <p>
-                <a href="https://github.com/bhatishan2003" target="_blank"
-                  >github.com/bhatishan2003</a
-                >
-              </p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon">
-              <i class="fab fa-linkedin"></i>
-            </div>
-            <div class="contact-details">
-              <h4>LinkedIn</h4>
-              <p>
-                <a
-                  href="https://www.linkedin.com/in/ishanbhat01/"
-                  target="_blank"
-                  >linkedin.com/in/ishanbhat01</a
-                >
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <script>
-      // Smooth scrolling animation
-      function animateOnScroll() {
-        const elements = document.querySelectorAll(".animate-on-scroll");
-
-        const observer = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.classList.add("visible");
-              }
-            });
-          },
-          {
-            threshold: 0.1,
-            rootMargin: "0px 0px -50px 0px",
-          }
-        );
-
-        elements.forEach((element) => {
-          observer.observe(element);
-        });
-      }
-
-      // Parallax effect for intro section
-      function handleParallax() {
-        const intro = document.getElementById("intro");
-        const scrolled = window.pageYOffset;
-        const rate = scrolled * -0.5;
-
-        if (intro) {
-          intro.style.transform = `translateY(${rate}px)`;
-        }
-      }
-
-      // Active navigation highlighting
-      function updateActiveNav() {
-        const sections = document.querySelectorAll("section");
-        const navItems = document.querySelectorAll(".nav-item");
-
-        let current = "";
-
-        sections.forEach((section) => {
-          const sectionTop = section.offsetTop;
-          const sectionHeight = section.clientHeight;
-
-          if (window.pageYOffset >= sectionTop - 200) {
-            current = section.getAttribute("id");
-          }
-        });
-
-        navItems.forEach((item) => {
-          item.style.background = "rgba(255, 255, 255, 0.2)";
-          const href = item.getAttribute("href");
-          if (href === `#${current}`) {
-            item.style.background = "rgba(255, 255, 255, 0.4)";
-          }
-        });
-      }
-
-      // Initialize animations and effects
-      document.addEventListener("DOMContentLoaded", () => {
-        animateOnScroll();
-
-        window.addEventListener("scroll", () => {
-          handleParallax();
-          updateActiveNav();
-        });
-      });
-
-      // Add click effect to buttons
-      document
-        .querySelectorAll(".btn, .project-card, .contact-item")
-        .forEach((element) => {
-          element.addEventListener("click", function (e) {
-            let ripple = document.createElement("span");
-            ripple.classList.add("ripple");
-            this.appendChild(ripple);
-
-            let x = e.clientX - e.target.offsetLeft;
-            let y = e.clientY - e.target.offsetTop;
-
-            ripple.style.left = `${x}px`;
-            ripple.style.top = `${y}px`;
-
-            setTimeout(() => {
-              ripple.remove();
-            }, 600);
-          });
-        });
-    </script>
+    </footer>
   </body>
 </html>
