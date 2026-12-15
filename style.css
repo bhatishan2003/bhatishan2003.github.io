@@ -137,8 +137,8 @@ ul {
 /* Hero -------------------------------------------------------------------- */
 
 .hero {
-  padding-top: 104px;
-  padding-bottom: 80px;
+  padding-top: 88px;
+  padding-bottom: 64px;
 }
 
 .eyebrow {
@@ -176,8 +176,8 @@ ul {
 
 .button {
   display: inline-block;
-  padding: 11px 20px;
-  border-radius: 4px;
+  padding: 11px 22px;
+  border-radius: 999px;
   background: var(--ink);
   color: var(--paper);
   font-size: 0.9rem;
@@ -209,11 +209,11 @@ ul {
   align-items: baseline;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 12px;
+  margin-bottom: 6px;
 }
 
 .section-heading h2 {
-  font-size: 1.3rem;
+  font-size: 1.45rem;
   font-weight: 650;
   letter-spacing: -0.02em;
 }
@@ -228,8 +228,12 @@ ul {
 /* Projects ---------------------------------------------------------------- */
 
 .project {
-  padding: 30px 0;
+  padding: 28px 0;
   border-bottom: 1px solid var(--line);
+}
+
+.project:first-child {
+  padding-top: 16px;
 }
 
 .project-top {
@@ -240,7 +244,7 @@ ul {
 }
 
 .project h3 {
-  font-size: 1.28rem;
+  font-size: 1.18rem;
   font-weight: 650;
   letter-spacing: -0.02em;
 }
@@ -274,20 +278,18 @@ ul {
 }
 
 .tags li {
-  padding: 2px 8px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--soft);
   color: var(--muted);
   font-size: 0.72rem;
   line-height: 1.6;
 }
 
 .more {
-  margin-top: 32px;
-  padding: 18px 22px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background: var(--soft);
+  margin-top: 28px;
+  padding-left: 16px;
+  border-left: 2px solid var(--ink);
   color: var(--muted);
   font-size: 0.95rem;
 }
@@ -301,47 +303,87 @@ ul {
 /* Experience -------------------------------------------------------------- */
 
 .job {
-  padding: 30px 0;
+  padding: 26px 0;
   border-bottom: 1px solid var(--line);
+}
+
+.job:first-of-type {
+  padding-top: 16px;
+}
+
+.job:last-child {
+  border-bottom: none;
+  padding-bottom: 4px;
 }
 
 .job-top {
   display: flex;
-  align-items: baseline;
+  align-items: flex-start;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 4px 16px;
+  gap: 6px 16px;
 }
 
 .job h3 {
-  font-size: 1.08rem;
+  font-size: 1.18rem;
   font-weight: 650;
   letter-spacing: -0.02em;
 }
 
+.job-company {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+
 .job-date {
   flex-shrink: 0;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--soft);
   color: var(--muted);
-  font-size: 0.82rem;
+  font-size: 0.74rem;
+  font-weight: 550;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
 
 .job-points {
-  margin-top: 10px;
-  padding-left: 18px;
-  list-style: disc;
+  max-width: 64ch;
+  margin-top: 12px;
   color: var(--muted);
-  font-size: 0.97rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.job-points li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.job-points li::before {
+  content: "";
+  position: absolute;
+  top: 0.62em;
+  left: 2px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--muted);
+  opacity: 0.55;
 }
 
 .job-points li + li {
-  margin-top: 6px;
+  margin-top: 8px;
 }
 
 /* About ------------------------------------------------------------------- */
 
 .prose {
   max-width: 66ch;
+  margin-top: 12px;
 }
 
 .prose p {
@@ -357,6 +399,7 @@ ul {
 
 .contact-intro {
   max-width: 60ch;
+  margin-top: 12px;
   margin-bottom: 16px;
   color: var(--muted);
   font-size: 0.98rem;
